@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+scikit-learn
+requests
+beautifulsoup4
+python-dotenv
+torch
+transformers<5
+sentence-transformers
+langchain<1
+langchain-core<1
+langchain-openai<1
+langchain-text-splitters<1
+google-cloud-translate
