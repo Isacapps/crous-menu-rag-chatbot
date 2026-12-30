@@ -66,4 +66,4 @@ Before starting, copy `.env.example` to `.env` and add your keys.
 
 Adrien Busché, Isabella Cappiello and Diego Fracassi, with equal credit. Advanced Programming course, Université de Strasbourg, 2024-2025.
 
-*This version was cleaned in December 2026: API keys and local paths removed, scraping updated to the new Crous website, and errors in the prompt and in the allergen list corrected.*
+*Revised by Isabella Cappiello in 2026.*
