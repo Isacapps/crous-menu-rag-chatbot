@@ -52,7 +52,15 @@ Before starting, copy `.env.example` to `.env` and add your keys.
 
 - `menu.py`: Streamlit app
 - `menu_functions.py`: scraping, allergens, translation and RAG
+- `presentation.pdf`: project slides
 - `data/recipe_allergens.csv`: recipe names (in French) and allergens, from recipes on Giallozafferano
+
+## Sources for the figures in the slides
+
+- Inhabitants (2021): [INSEE](https://www.insee.fr/fr/statistiques/7741026)
+- Students: [about 52,000, 20% of them international](https://www.strasbourg-place-financiere-tertiaire.alsace/membres/unistra/), so about 10,400
+- Allergies, 10-40% depending on the country: [World Allergy Organization, quoted by Allergy UK](https://www.allergyuk.org/about-us/media-centre/statistics-and-figures/)
+- Lactose as the most common intolerance: [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/21688-food-intolerance)
 
 ## Authors
 
